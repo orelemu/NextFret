@@ -17,7 +17,7 @@ NextFret is a mobile app and backend system that helps guitarists learn songs, d
 ## 🎵 Key Features
 
 * **Song Search:** Find songs and view their chords.
-* **Recommendations:** Personalized suggestions based on user profile.
+* **Recommendations:** Personalized suggestions based on user profile - preferred genres and known chords.
 * **User Library:** Save and organize favorite songs and chords.
 * **Chord Display:** Learn chords directly within the app.
 * **Metadata & Artwork:** Integrated iTunes API for covers and track info.
