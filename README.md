@@ -84,5 +84,5 @@ Run on emulator or scan QR with Expo Go.
 
 ## 👥 Authors
 
-* **@orelemu** – Mobile & backend development
-* **@YuvalGreenberg** – Core architecture & backend logic
+* **@orelemu**
+* **@YuvalGreenberg**
