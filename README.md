@@ -20,9 +20,10 @@ NextFret is a mobile app and backend system that helps guitarists learn songs, d
 * **Recommendations:** Personalized suggestions based on user profile - preferred genres and known chords.
 * **User Library:** Save and organize favorite songs and chords.
 * **Chord Display:** Learn chords directly within the app.
-* **Metadata & Artwork:** Integrated iTunes API for covers and track info.
-* **Playback Support:** Prepared for audio features via `expo-av`.
-* **Data Parsing Engine:** Processed a massive dataset of tens of thousands of songs in multiple formats, building a custom **parser** that filtered and standardized them into a single clean format for analysis.
+* **Metadata & Artwork:** Integrated iTunes API for song metadata and album artwork.
+* **Data Parsing Engine:** Processed a massive dataset of songs from various formats and file types.  
+  Built a custom **parser** that filtered, normalized, and condensed the dataset — keeping only standardized `.chopro` chord files, resulting in a clean, uniform dataset ready for analysis and model training.
+
 
 ---
 
